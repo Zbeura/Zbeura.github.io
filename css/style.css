@@ -620,6 +620,9 @@ html.dark .main-partner { background: var(--surface); }
 html.dark .main-partner:hover { background: var(--surface-alt); }
 html.dark .edition { background: var(--surface); }
 html.dark .edition.featured { background: var(--surface-alt); }
+html.dark .nav-brand img,
+html.dark .hero-logo,
+html.dark .footer-brand img { filter: invert(1); }
 
 /* ===== Download editions ===== */
 .editions {
