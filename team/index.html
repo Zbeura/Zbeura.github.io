@@ -10,7 +10,7 @@
 <link rel="icon" type="image/png" sizes="192x192" href="/assets/mark-192.png">
 <link rel="apple-touch-icon" href="/assets/mark-192.png">
 <link rel="stylesheet" href="/css/style.css">
-<script>document.documentElement.setAttribute("data-title-ro","Echipa");document.documentElement.setAttribute("data-title-en","Team");</script>
+<script>document.documentElement.setAttribute("data-title-ro","Echipa");document.documentElement.setAttribute("data-title-en","Team");(function(){try{var t=localStorage.getItem("zbeura.theme");if(t==="dark"||(t==null&&matchMedia("(prefers-color-scheme:dark)").matches))document.documentElement.classList.add("dark");}catch(e){}})();</script>
 </head>
 <body>
 <header class="nav">
@@ -25,6 +25,10 @@
     <a href="/team/" class="active" data-ro="Echipa" data-en="Team">Echipa</a>
     <a href="/partners/"  data-ro="Parteneriate" data-en="Partnerships">Parteneriate</a>
   </nav>
+  <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Schimbă tema" title="Schimbă tema">
+    <svg class="t-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+    <svg class="t-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+  </button>
   <div class="lang-toggle" role="group" aria-label="Language">
     <button type="button" data-lang="ro" class="active">RO</button>
     <span>/</span>
@@ -84,6 +88,7 @@
     </a>
   </div>
 </footer>
+<script src="/js/theme.js"></script>
 <script src="/js/lang.js"></script>
 <script src="/js/nav.js"></script>
 </body>

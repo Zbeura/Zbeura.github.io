@@ -10,7 +10,7 @@
 <link rel="icon" type="image/png" sizes="192x192" href="/assets/mark-192.png">
 <link rel="apple-touch-icon" href="/assets/mark-192.png">
 <link rel="stylesheet" href="/css/style.css">
-<script>document.documentElement.setAttribute("data-title-ro","Descarcă");document.documentElement.setAttribute("data-title-en","Download");</script>
+<script>document.documentElement.setAttribute("data-title-ro","Descarcă");document.documentElement.setAttribute("data-title-en","Download");(function(){try{var t=localStorage.getItem("zbeura.theme");if(t==="dark"||(t==null&&matchMedia("(prefers-color-scheme:dark)").matches))document.documentElement.classList.add("dark");}catch(e){}})();</script>
 </head>
 <body>
 <header class="nav">
@@ -25,6 +25,10 @@
     <a href="/team/"  data-ro="Echipa" data-en="Team">Echipa</a>
     <a href="/partners/"  data-ro="Parteneriate" data-en="Partnerships">Parteneriate</a>
   </nav>
+  <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Schimbă tema" title="Schimbă tema">
+    <svg class="t-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+    <svg class="t-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+  </button>
   <div class="lang-toggle" role="group" aria-label="Language">
     <button type="button" data-lang="ro" class="active">RO</button>
     <span>/</span>
@@ -37,37 +41,129 @@
 <main>
   <section class="page-head">
     <h1 data-ro="Descarcă ZbeuraOS" data-en="Download ZbeuraOS">Descarcă ZbeuraOS</h1>
-    <p data-ro="Imaginea ISO oficială va fi publicată pe GitHub Releases."
-       data-en="The official ISO will be published on GitHub Releases.">
-      Imaginea ISO oficială va fi publicată pe GitHub Releases.
+    <p data-ro="Trei ediții, fiecare pentru alt tip de hardware. Fiecare cu linkuri mirror (Google Drive și MEGA)."
+       data-en="Three editions, each for a different class of hardware. Each with mirror links (Google Drive and MEGA).">
+      Trei ediții, fiecare pentru alt tip de hardware. Fiecare cu linkuri mirror (Google Drive și MEGA).
     </p>
   </section>
-  <section class="section">
-    <div class="download-card">
-      <div class="dl-row">
-        <span class="dl-label" data-ro="Versiune" data-en="Version">Versiune</span>
-        <span class="dl-val">1.0</span>
+
+  <section class="section editions">
+    <!-- ================= LITE ================= -->
+    <article class="edition" id="lite">
+      <header class="ed-head">
+        <h2>ZbeuraOS Lite</h2>
+        <p class="ed-tag"
+           data-ro="Pentru sisteme foarte vechi, mașini virtuale ușoare sau embedded."
+           data-en="For very old systems, light virtual machines or embedded devices.">
+          Pentru sisteme foarte vechi, mașini virtuale ușoare sau embedded.
+        </p>
+      </header>
+      <div class="ed-specs">
+        <div class="spec">
+          <h3 data-ro="Minim" data-en="Minimum">Minim</h3>
+          <dl>
+            <dt>CPU</dt><dd>1 GHz Single-Core (x86 / x64 / ARM)</dd>
+            <dt>RAM</dt><dd>128 MB</dd>
+            <dt data-ro="Stocare" data-en="Storage">Stocare</dt><dd>2 GB</dd>
+            <dt>GPU</dt><dd data-ro="VGA de bază (800×600)" data-en="Basic VGA (800×600)">VGA de bază (800×600)</dd>
+          </dl>
+        </div>
+        <div class="spec">
+          <h3 data-ro="Recomandat" data-en="Recommended">Recomandat</h3>
+          <dl>
+            <dt>CPU</dt><dd>1.5 GHz Dual-Core</dd>
+            <dt>RAM</dt><dd>256 MB</dd>
+            <dt data-ro="Stocare" data-en="Storage">Stocare</dt><dd data-ro="5 GB (SSD recomandat)" data-en="5 GB (SSD recommended)">5 GB (SSD recomandat)</dd>
+            <dt>GPU</dt><dd data-ro="1024×768 cu accelerare 2D" data-en="1024×768 with basic 2D">1024×768 cu accelerare 2D</dd>
+          </dl>
+        </div>
       </div>
-      <div class="dl-row">
-        <span class="dl-label" data-ro="Arhitectură" data-en="Architecture">Arhitectură</span>
-        <span class="dl-val">x86_64</span>
+      <div class="ed-dl">
+        <a class="btn btn-primary" href="https://mega.nz/file/iCZWGSLS#KbcQywtlMUJcURiEddyR7WNhQpB_P2WqU0RTb5VC88o" target="_blank" rel="noopener">MEGA</a>
+        <a class="btn btn-outline" href="https://drive.google.com/drive/folders/1vVNZjF59jjJ9qYcL9h0tRBNdSNuQUS_n" target="_blank" rel="noopener">Google Drive</a>
       </div>
-      <div class="dl-row">
-        <span class="dl-label" data-ro="Format" data-en="Format">Format</span>
-        <span class="dl-val">ISO</span>
+    </article>
+
+    <!-- ================= BASE ================= -->
+    <article class="edition featured" id="base">
+      <header class="ed-head">
+        <span class="ed-badge" data-ro="Recomandat" data-en="Recommended">Recomandat</span>
+        <h2>ZbeuraOS <span data-ro="(Standard)" data-en="(Standard)">(Standard)</span></h2>
+        <p class="ed-tag"
+           data-ro="Ediția standard pentru utilizare zilnică, multitasking ușor și navigare."
+           data-en="The standard edition for daily use, light multitasking and browsing.">
+          Ediția standard pentru utilizare zilnică, multitasking ușor și navigare.
+        </p>
+      </header>
+      <div class="ed-specs">
+        <div class="spec">
+          <h3 data-ro="Minim" data-en="Minimum">Minim</h3>
+          <dl>
+            <dt>CPU</dt><dd>1.5 GHz Single/Dual-Core (x64)</dd>
+            <dt>RAM</dt><dd>256 MB</dd>
+            <dt data-ro="Stocare" data-en="Storage">Stocare</dt><dd>10 GB</dd>
+            <dt>GPU</dt><dd data-ro="DirectX 9 / OpenGL 2.0 (1024×768)" data-en="DirectX 9 / OpenGL 2.0 (1024×768)">DirectX 9 / OpenGL 2.0 (1024×768)</dd>
+          </dl>
+        </div>
+        <div class="spec">
+          <h3 data-ro="Recomandat" data-en="Recommended">Recomandat</h3>
+          <dl>
+            <dt>CPU</dt><dd data-ro="2.0 GHz Dual-Core sau mai bun" data-en="2.0 GHz Dual-Core or better">2.0 GHz Dual-Core sau mai bun</dd>
+            <dt>RAM</dt><dd>512 MB</dd>
+            <dt data-ro="Stocare" data-en="Storage">Stocare</dt><dd>20 GB (SSD)</dd>
+            <dt>GPU</dt><dd data-ro="128 MB VRAM, 1280×720 (HD)+" data-en="128 MB VRAM, 1280×720 (HD)+">128 MB VRAM, 1280×720 (HD)+</dd>
+          </dl>
+        </div>
       </div>
-      <div class="dl-row">
-        <span class="dl-label" data-ro="Status" data-en="Status">Status</span>
-        <span class="dl-val tag" data-ro="În curând" data-en="Coming soon">În curând</span>
+      <div class="ed-dl">
+        <a class="btn btn-primary" href="https://mega.nz/file/CCRTEQgY#dMJ2EpaAm57OI9m7p7WqIZC2Ee20svgvF3VPDhgVyPc" target="_blank" rel="noopener">MEGA</a>
+        <a class="btn btn-outline" href="https://drive.google.com/drive/folders/1vVNZjF59jjJ9qYcL9h0tRBNdSNuQUS_n" target="_blank" rel="noopener">Google Drive</a>
       </div>
-      <a href="https://github.com/Zbeura/Zbeura/releases" class="btn btn-primary btn-wide" target="_blank" rel="noopener"
-         data-ro="Verifică release-urile" data-en="Check releases">Verifică release-urile</a>
-      <p class="dl-note"
-         data-ro="ISO-ul oficial va fi publicat la github.com/Zbeura/Zbeura/releases imediat ce prima versiune e stabilă."
-         data-en="The official ISO will be published at github.com/Zbeura/Zbeura/releases as soon as the first version is stable.">
-        ISO-ul oficial va fi publicat la github.com/Zbeura/Zbeura/releases imediat ce prima versiune e stabilă.
-      </p>
-    </div>
+    </article>
+
+    <!-- ================= PRO ================= -->
+    <article class="edition" id="pro">
+      <header class="ed-head">
+        <h2>ZbeuraOS PRO</h2>
+        <p class="ed-tag"
+           data-ro="Pentru utilizatori avansați, aplicații complexe și multitasking intensiv."
+           data-en="For advanced users, complex apps and heavy multitasking.">
+          Pentru utilizatori avansați, aplicații complexe și multitasking intensiv.
+        </p>
+      </header>
+      <div class="ed-specs">
+        <div class="spec">
+          <h3 data-ro="Minim" data-en="Minimum">Minim</h3>
+          <dl>
+            <dt>CPU</dt><dd>2.0 GHz Dual-Core (x64)</dd>
+            <dt>RAM</dt><dd>1 GB</dd>
+            <dt data-ro="Stocare" data-en="Storage">Stocare</dt><dd>25 GB</dd>
+            <dt>GPU</dt><dd>256 MB VRAM, OpenGL 3.0+ (1280×720)</dd>
+          </dl>
+        </div>
+        <div class="spec">
+          <h3 data-ro="Recomandat" data-en="Recommended">Recomandat</h3>
+          <dl>
+            <dt>CPU</dt><dd data-ro="2.5 GHz Quad-Core sau mai bun" data-en="2.5 GHz Quad-Core or better">2.5 GHz Quad-Core sau mai bun</dd>
+            <dt>RAM</dt><dd>2 GB</dd>
+            <dt data-ro="Stocare" data-en="Storage">Stocare</dt><dd>50 GB (SSD)</dd>
+            <dt>GPU</dt><dd data-ro="512 MB+ VRAM, 1920×1080 (Full HD)" data-en="512 MB+ VRAM, 1920×1080 (Full HD)">512 MB+ VRAM, 1920×1080 (Full HD)</dd>
+          </dl>
+        </div>
+      </div>
+      <div class="ed-dl">
+        <a class="btn btn-primary" href="https://mega.nz/file/SaZEmbTb#m7O4zdGt4b8H08-jffHXPjtKsiSm_sIltLEqlnVWaZQ" target="_blank" rel="noopener">MEGA</a>
+        <a class="btn btn-outline" href="https://drive.google.com/drive/folders/1vVNZjF59jjJ9qYcL9h0tRBNdSNuQUS_n" target="_blank" rel="noopener">Google Drive</a>
+      </div>
+    </article>
+  </section>
+
+  <section class="section mirror-note">
+    <p class="dl-note"
+       data-ro="Toate ISO-urile sunt disponibile ca mirror și pe GitHub Releases la github.com/Zbeura/Zbeura/releases."
+       data-en="All ISOs are also mirrored on GitHub Releases at github.com/Zbeura/Zbeura/releases.">
+      Toate ISO-urile sunt disponibile ca mirror și pe GitHub Releases la github.com/Zbeura/Zbeura/releases.
+    </p>
   </section>
 </main>
 <footer class="footer">
@@ -90,6 +186,7 @@
     </a>
   </div>
 </footer>
+<script src="/js/theme.js"></script>
 <script src="/js/lang.js"></script>
 <script src="/js/nav.js"></script>
 </body>
