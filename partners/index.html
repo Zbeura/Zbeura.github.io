@@ -18,7 +18,7 @@
     <img src="/assets/mark-48.png" alt="" width="28" height="28">
     <span>ZbeuraOS</span>
   </a>
-  <nav class="nav-links">
+  <nav class="nav-links" id="nav-links">
     <a href="/"  data-ro="Acasă" data-en="Home">Acasă</a>
     <a href="/features/"  data-ro="Caracteristici" data-en="Features">Caracteristici</a>
     <a href="/download/"  data-ro="Descarcă" data-en="Download">Descarcă</a>
@@ -30,6 +30,9 @@
     <span>/</span>
     <button type="button" data-lang="en">EN</button>
   </div>
+  <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Meniu" aria-expanded="false" aria-controls="nav-links">
+    <span></span><span></span><span></span>
+  </button>
 </header>
 <main>
   <section class="page-head">
@@ -77,5 +80,6 @@
   </div>
 </footer>
 <script src="/js/lang.js"></script>
+<script src="/js/nav.js"></script>
 </body>
 </html>

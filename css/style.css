@@ -94,6 +94,34 @@ a { color: inherit; }
 }
 .lang-toggle span { color: var(--border); }
 
+.nav-toggle {
+  display: none;
+  background: none;
+  border: 1px solid var(--border);
+  padding: 8px 10px;
+  cursor: pointer;
+  border-radius: 2px;
+  margin-left: 8px;
+  flex-direction: column;
+  gap: 4px;
+  transition: border-color .15s ease;
+}
+.nav-toggle:hover { border-color: var(--fg); }
+.nav-toggle span {
+  display: block;
+  width: 20px;
+  height: 2px;
+  background: var(--fg);
+  transition: transform .2s ease, opacity .2s ease;
+}
+.nav.is-open .nav-toggle span:nth-child(1) {
+  transform: translateY(6px) rotate(45deg);
+}
+.nav.is-open .nav-toggle span:nth-child(2) { opacity: 0; }
+.nav.is-open .nav-toggle span:nth-child(3) {
+  transform: translateY(-6px) rotate(-45deg);
+}
+
 /* ===== Hero ===== */
 .hero {
   max-width: var(--max);
@@ -473,26 +501,49 @@ a { color: inherit; }
 
 /* ===== Mobile ===== */
 @media (max-width: 860px) {
-  .nav { padding: 0 16px; gap: 10px; }
-  .nav-brand span { display: none; }
-  .nav-links {
-    order: 3;
-    width: 100%;
-    gap: 14px;
-    justify-content: center;
-    margin: 0;
-    padding: 6px 0;
-    border-top: 1px solid var(--border);
-    font-size: 13px;
-    overflow-x: auto;
-    white-space: nowrap;
-  }
   .nav {
-    height: auto;
-    flex-wrap: wrap;
-    padding-top: 10px;
+    padding: 0 16px;
+    gap: 8px;
+    height: var(--nav-h);
   }
+  .nav-brand span { display: inline; }
+  .nav-toggle { display: inline-flex; }
   .lang-toggle { margin-left: auto; }
+  .nav-links {
+    position: absolute;
+    top: var(--nav-h);
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    gap: 0;
+    background: var(--bg);
+    border-bottom: 1px solid var(--border);
+    margin: 0;
+    padding: 8px 0;
+    max-height: 0;
+    overflow: hidden;
+    visibility: hidden;
+    transition: max-height .25s ease, visibility .25s;
+  }
+  .nav.is-open .nav-links {
+    max-height: 70vh;
+    visibility: visible;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+  }
+  .nav-links a {
+    display: block;
+    padding: 14px 20px;
+    font-size: 15px;
+    border-bottom: none;
+    border-left: 2px solid transparent;
+  }
+  .nav-links a.active {
+    border-bottom: none;
+    border-left-color: var(--fg);
+    background: #f7f7f7;
+  }
+  .nav-links a:hover { border-bottom: none; background: #f7f7f7; }
+  body.nav-open { overflow: hidden; }
 }
 @media (max-width: 760px) {
   .hero { padding: 48px 20px 40px; }
