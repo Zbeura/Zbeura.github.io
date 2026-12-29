@@ -702,6 +702,14 @@ html.dark .footer-brand img { filter: invert(1) hue-rotate(180deg); }
   flex-wrap: wrap;
 }
 .ed-dl .btn { flex: 1; padding: 10px 14px; font-size: 14px; }
+.ed-filesize {
+  margin: 12px 0 0;
+  font-size: 12px;
+  color: var(--muted);
+  font-feature-settings: "tnum";
+  text-align: center;
+  font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+}
 .mirror-note { padding-top: 0; }
 .mirror-note p { text-align: center; }
 
