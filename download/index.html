@@ -42,128 +42,240 @@
 <main>
   <section class="page-head">
     <h1 data-ro="Descarcă ZbeuraOS" data-en="Download ZbeuraOS">Descarcă ZbeuraOS</h1>
-    <p data-ro="Trei ediții, fiecare pentru alt tip de hardware. Fiecare cu linkuri mirror (Google Drive și MEGA)."
-       data-en="Three editions, each for a different class of hardware. Each with mirror links (Google Drive and MEGA).">
-      Trei ediții, fiecare pentru alt tip de hardware. Fiecare cu linkuri mirror (Google Drive și MEGA).
+    <p data-ro="Șase ediții, de la stația modernă până la PC-uri de 15 ani. Edițiile Linux (KDE Plasma, XFCE, LXQt, JWM) și Android-x86."
+       data-en="Six editions, from modern workstation to 15-year-old PCs. Linux editions (KDE Plasma, XFCE, LXQt, JWM) and Android-x86.">
+      Șase ediții, de la stația modernă până la PC-uri de 15 ani. Edițiile Linux (KDE Plasma, XFCE, LXQt, JWM) și Android-x86.
     </p>
   </section>
 
   <section class="section editions">
-    <!-- ================= LITE ================= -->
-    <article class="edition" id="lite">
-      <header class="ed-head">
-        <h2>ZbeuraOS Lite</h2>
-        <p class="ed-tag"
-           data-ro="Pentru sisteme foarte vechi, mașini virtuale ușoare sau embedded."
-           data-en="For very old systems, light virtual machines or embedded devices.">
-          Pentru sisteme foarte vechi, mașini virtuale ușoare sau embedded.
-        </p>
-      </header>
-      <div class="ed-specs">
-        <div class="spec">
-          <h3 data-ro="Minim" data-en="Minimum">Minim</h3>
-          <dl>
-            <dt>CPU</dt><dd>1 GHz Single-Core (x86 / x64 / ARM)</dd>
-            <dt>RAM</dt><dd>128 MB</dd>
-            <dt>GPU</dt><dd data-ro="VGA de bază (800×600)" data-en="Basic VGA (800×600)">VGA de bază (800×600)</dd>
-          </dl>
-        </div>
-        <div class="spec">
-          <h3 data-ro="Recomandat" data-en="Recommended">Recomandat</h3>
-          <dl>
-            <dt>CPU</dt><dd>1.5 GHz Dual-Core</dd>
-            <dt>RAM</dt><dd>256 MB</dd>
-            <dt data-ro="Stocare" data-en="Storage">Stocare</dt><dd data-ro="5 GB (SSD recomandat)" data-en="5 GB (SSD recommended)">5 GB (SSD recomandat)</dd>
-            <dt>GPU</dt><dd data-ro="1024×768 cu accelerare 2D" data-en="1024×768 with basic 2D">1024×768 cu accelerare 2D</dd>
-          </dl>
-        </div>
-      </div>
-      <div class="ed-dl">
-        <a class="btn btn-primary" href="https://mega.nz/file/CCRTEQgY#dMJ2EpaAm57OI9m7p7WqIZC2Ee20svgvF3VPDhgVyPc" target="_blank" rel="noopener">MEGA</a>
-        <a class="btn btn-outline" href="https://drive.google.com/drive/folders/1vVNZjF59jjJ9qYcL9h0tRBNdSNuQUS_n" target="_blank" rel="noopener">Google Drive</a>
-      </div>
-      <p class="ed-filesize">ZbeuraOS-1.0-i386.iso · 899 MB</p>
-    </article>
 
-    <!-- ================= BASE ================= -->
-    <article class="edition featured" id="base">
-      <header class="ed-head">
-        <span class="ed-badge" data-ro="Recomandat" data-en="Recommended">Recomandat</span>
-        <h2>ZbeuraOS <span data-ro="(Standard)" data-en="(Standard)">(Standard)</span></h2>
-        <p class="ed-tag"
-           data-ro="Ediția standard pentru utilizare zilnică, multitasking ușor și navigare."
-           data-en="The standard edition for daily use, light multitasking and browsing.">
-          Ediția standard pentru utilizare zilnică, multitasking ușor și navigare.
-        </p>
-      </header>
-      <div class="ed-specs">
-        <div class="spec">
-          <h3 data-ro="Minim" data-en="Minimum">Minim</h3>
-          <dl>
-            <dt>CPU</dt><dd>1.5 GHz Single/Dual-Core (x64)</dd>
-            <dt>RAM</dt><dd>256 MB</dd>
-            <dt>GPU</dt><dd data-ro="DirectX 9 / OpenGL 2.0 (1024×768)" data-en="DirectX 9 / OpenGL 2.0 (1024×768)">DirectX 9 / OpenGL 2.0 (1024×768)</dd>
-          </dl>
-        </div>
-        <div class="spec">
-          <h3 data-ro="Recomandat" data-en="Recommended">Recomandat</h3>
-          <dl>
-            <dt>CPU</dt><dd data-ro="2.0 GHz Dual-Core sau mai bun" data-en="2.0 GHz Dual-Core or better">2.0 GHz Dual-Core sau mai bun</dd>
-            <dt>RAM</dt><dd>512 MB</dd>
-            <dt data-ro="Stocare" data-en="Storage">Stocare</dt><dd>20 GB (SSD)</dd>
-            <dt>GPU</dt><dd data-ro="128 MB VRAM, 1280×720 (HD)+" data-en="128 MB VRAM, 1280×720 (HD)+">128 MB VRAM, 1280×720 (HD)+</dd>
-          </dl>
-        </div>
-      </div>
-      <div class="ed-dl">
-        <a class="btn btn-primary" href="https://mega.nz/file/iCZWGSLS#KbcQywtlMUJcURiEddyR7WNhQpB_P2WqU0RTb5VC88o" target="_blank" rel="noopener">MEGA</a>
-        <a class="btn btn-outline" href="https://drive.google.com/drive/folders/1vVNZjF59jjJ9qYcL9h0tRBNdSNuQUS_n" target="_blank" rel="noopener">Google Drive</a>
-      </div>
-      <p class="ed-filesize">ZbeuraOS-1.0-Base amd64.iso · 1.36 GB</p>
-    </article>
-
-    <!-- ================= PRO ================= -->
+    <!-- ============== 1. ZbeuraOS PRO (64-bit, KDE Plasma) ============== -->
     <article class="edition" id="pro">
       <header class="ed-head">
-        <h2>ZbeuraOS PRO</h2>
+        <h2>ZbeuraOS PRO <span class="ed-sub">64-bit · KDE Plasma</span></h2>
         <p class="ed-tag"
-           data-ro="Pentru utilizatori avansați, aplicații complexe și multitasking intensiv."
-           data-en="For advanced users, complex apps and heavy multitasking.">
-          Pentru utilizatori avansați, aplicații complexe și multitasking intensiv.
+           data-ro="Ediția flagship pentru stații moderne. KDE Plasma, Vulkan out-of-the-box, suport complet 3D."
+           data-en="Flagship edition for modern workstations. KDE Plasma, Vulkan out-of-the-box, full 3D support.">
+          Ediția flagship pentru stații moderne. KDE Plasma, Vulkan out-of-the-box, suport complet 3D.
         </p>
       </header>
       <div class="ed-specs">
         <div class="spec">
           <h3 data-ro="Minim" data-en="Minimum">Minim</h3>
           <dl>
-            <dt>CPU</dt><dd>2.0 GHz Dual-Core (x64)</dd>
-            <dt>RAM</dt><dd>1 GB</dd>
-            <dt>GPU</dt><dd>256 MB VRAM, OpenGL 3.0+ (1280×720)</dd>
+            <dt>CPU</dt><dd data-ro="64-bit, 2 nuclee, 1,5 GHz" data-en="64-bit, 2 cores, 1.5 GHz">64-bit, 2 nuclee, 1,5 GHz</dd>
+            <dt>RAM</dt><dd>2 GB</dd>
+            <dt data-ro="Disc" data-en="Disk">Disc</dt><dd>15 GB</dd>
+            <dt>GPU</dt><dd data-ro="cu accelerare 3D" data-en="3D acceleration">cu accelerare 3D</dd>
+            <dt data-ro="Stick USB" data-en="USB stick">Stick USB</dt><dd>4 GB</dd>
           </dl>
         </div>
         <div class="spec">
           <h3 data-ro="Recomandat" data-en="Recommended">Recomandat</h3>
           <dl>
-            <dt>CPU</dt><dd data-ro="2.5 GHz Quad-Core sau mai bun" data-en="2.5 GHz Quad-Core or better">2.5 GHz Quad-Core sau mai bun</dd>
-            <dt>RAM</dt><dd>2 GB</dd>
-            <dt data-ro="Stocare" data-en="Storage">Stocare</dt><dd>50 GB (SSD)</dd>
-            <dt>GPU</dt><dd data-ro="512 MB+ VRAM, 1920×1080 (Full HD)" data-en="512 MB+ VRAM, 1920×1080 (Full HD)">512 MB+ VRAM, 1920×1080 (Full HD)</dd>
+            <dt>CPU</dt><dd data-ro="4-6 nuclee, 3 GHz" data-en="4-6 cores, 3 GHz">4-6 nuclee, 3 GHz</dd>
+            <dt>RAM</dt><dd>16 GB</dd>
+            <dt data-ro="Disc" data-en="Disk">Disc</dt><dd data-ro="SSD de 100 GB" data-en="100 GB SSD">SSD de 100 GB</dd>
+            <dt>GPU</dt><dd data-ro="dedicată, cu Vulkan" data-en="dedicated, Vulkan">dedicată, cu Vulkan</dd>
           </dl>
         </div>
       </div>
       <div class="ed-dl">
-        <a class="btn btn-primary" href="https://mega.nz/file/SaZEmbTb#m7O4zdGt4b8H08-jffHXPjtKsiSm_sIltLEqlnVWaZQ" target="_blank" rel="noopener">MEGA</a>
-        <a class="btn btn-outline" href="https://drive.google.com/drive/folders/1vVNZjF59jjJ9qYcL9h0tRBNdSNuQUS_n" target="_blank" rel="noopener">Google Drive</a>
+        <a class="btn" style="opacity:.55;pointer-events:none"
+           data-ro="În curând" data-en="Coming soon">În curând</a>
       </div>
-      <p class="ed-filesize">ZbeuraOS-PRO-1.0-amd64.iso · 2.5 GB</p>
+      <p class="ed-filesize" data-ro="ISO: în curând" data-en="ISO: coming soon">ISO: în curând</p>
     </article>
+
+    <!-- ============== 2. ZbeuraOS (64-bit, XFCE4) ============== -->
+    <article class="edition" id="standard">
+      <header class="ed-head">
+        <h2>ZbeuraOS <span class="ed-sub">64-bit · XFCE4</span></h2>
+        <p class="ed-tag"
+           data-ro="Ediția standard pentru PC-uri obișnuite. XFCE4, echilibru între viteză și funcționalitate."
+           data-en="Standard edition for regular PCs. XFCE4, balanced speed and functionality.">
+          Ediția standard pentru PC-uri obișnuite. XFCE4, echilibru între viteză și funcționalitate.
+        </p>
+      </header>
+      <div class="ed-specs">
+        <div class="spec">
+          <h3 data-ro="Minim" data-en="Minimum">Minim</h3>
+          <dl>
+            <dt>CPU</dt><dd data-ro="64-bit, 1 nucleu, 1 GHz" data-en="64-bit, 1 core, 1 GHz">64-bit, 1 nucleu, 1 GHz</dd>
+            <dt>RAM</dt><dd data-ro="1 GB (2 GB la instalare)" data-en="1 GB (2 GB to install)">1 GB (2 GB la instalare)</dd>
+            <dt data-ro="Disc" data-en="Disk">Disc</dt><dd>15 GB</dd>
+            <dt data-ro="Stick USB" data-en="USB stick">Stick USB</dt><dd>2 GB</dd>
+          </dl>
+        </div>
+        <div class="spec">
+          <h3 data-ro="Recomandat" data-en="Recommended">Recomandat</h3>
+          <dl>
+            <dt>CPU</dt><dd data-ro="4 nuclee, 2,5 GHz" data-en="4 cores, 2.5 GHz">4 nuclee, 2,5 GHz</dd>
+            <dt>RAM</dt><dd>8 GB</dd>
+            <dt data-ro="Disc" data-en="Disk">Disc</dt><dd data-ro="SSD de 60 GB" data-en="60 GB SSD">SSD de 60 GB</dd>
+            <dt>GPU</dt><dd data-ro="cu Vulkan" data-en="with Vulkan">cu Vulkan</dd>
+          </dl>
+        </div>
+      </div>
+      <div class="ed-dl">
+        <a class="btn" style="opacity:.55;pointer-events:none"
+           data-ro="În curând" data-en="Coming soon">În curând</a>
+      </div>
+      <p class="ed-filesize" data-ro="ISO: în curând" data-en="ISO: coming soon">ISO: în curând</p>
+    </article>
+
+    <!-- ============== 3. ZbeuraOS 32-bit (LXQt) ============== -->
+    <article class="edition" id="32bit">
+      <header class="ed-head">
+        <h2>ZbeuraOS 32-bit <span class="ed-sub">LXQt</span></h2>
+        <p class="ed-tag"
+           data-ro="Pentru PC-uri 32-bit cu PAE. LXQt, interfață completă pe hardware vechi de 10-15 ani."
+           data-en="For 32-bit PCs with PAE. LXQt, full interface on hardware 10-15 years old.">
+          Pentru PC-uri 32-bit cu PAE. LXQt, interfață completă pe hardware vechi de 10-15 ani.
+        </p>
+      </header>
+      <div class="ed-specs">
+        <div class="spec">
+          <h3 data-ro="Minim" data-en="Minimum">Minim</h3>
+          <dl>
+            <dt>CPU</dt><dd data-ro="800 MHz, cu PAE" data-en="800 MHz, with PAE">800 MHz, cu PAE</dd>
+            <dt>RAM</dt><dd data-ro="256 MB (512 MB la instalare)" data-en="256 MB (512 MB to install)">256 MB (512 MB la instalare)</dd>
+            <dt data-ro="Disc" data-en="Disk">Disc</dt><dd>6 GB</dd>
+            <dt data-ro="Stick USB" data-en="USB stick">Stick USB</dt><dd>1 GB</dd>
+          </dl>
+        </div>
+        <div class="spec">
+          <h3 data-ro="Recomandat" data-en="Recommended">Recomandat</h3>
+          <dl>
+            <dt>CPU</dt><dd data-ro="2 nuclee, 1,6 GHz" data-en="2 cores, 1.6 GHz">2 nuclee, 1,6 GHz</dd>
+            <dt>RAM</dt><dd>2 GB</dd>
+            <dt data-ro="Disc" data-en="Disk">Disc</dt><dd>20 GB</dd>
+          </dl>
+        </div>
+      </div>
+      <div class="ed-dl">
+        <a class="btn" style="opacity:.55;pointer-events:none"
+           data-ro="În curând" data-en="Coming soon">În curând</a>
+      </div>
+      <p class="ed-filesize" data-ro="ISO: în curând" data-en="ISO: coming soon">ISO: în curând</p>
+    </article>
+
+    <!-- ============== 4. Zbeura SuperLite 1.0 (32-bit, JWM) — MEGA LIVE ============== -->
+    <article class="edition featured" id="superlite">
+      <header class="ed-head">
+        <span class="ed-badge" data-ro="Disponibil" data-en="Available">Disponibil</span>
+        <h2>Zbeura SuperLite 1.0 <span class="ed-sub">32-bit · JWM</span></h2>
+        <p class="ed-tag"
+           data-ro="Ediția ultra-lite pentru PC-uri cu peste 15 ani. JWM, pornește pe 500 MHz și 128 MB RAM."
+           data-en="Ultra-lite edition for 15+ year old PCs. JWM, boots on 500 MHz and 128 MB RAM.">
+          Ediția ultra-lite pentru PC-uri cu peste 15 ani. JWM, pornește pe 500 MHz și 128 MB RAM.
+        </p>
+      </header>
+      <div class="ed-specs">
+        <div class="spec">
+          <h3 data-ro="Minim" data-en="Minimum">Minim</h3>
+          <dl>
+            <dt>CPU</dt><dd data-ro="500 MHz, cu PAE" data-en="500 MHz, with PAE">500 MHz, cu PAE</dd>
+            <dt>RAM</dt><dd data-ro="128 MB (256 MB de pe stick)" data-en="128 MB (256 MB from USB)">128 MB (256 MB de pe stick)</dd>
+            <dt data-ro="Disc" data-en="Disk">Disc</dt><dd>2,5 GB</dd>
+            <dt data-ro="Stick USB" data-en="USB stick">Stick USB</dt><dd>512 MB</dd>
+          </dl>
+        </div>
+        <div class="spec">
+          <h3 data-ro="Recomandat" data-en="Recommended">Recomandat</h3>
+          <dl>
+            <dt>CPU</dt><dd>1,6 GHz</dd>
+            <dt>RAM</dt><dd>512 MB</dd>
+            <dt data-ro="Disc" data-en="Disk">Disc</dt><dd>8 GB</dd>
+          </dl>
+        </div>
+      </div>
+      <div class="ed-dl">
+        <a class="btn btn-primary" href="https://mega.nz/file/LOhgyY7S#oONoWmzJLbha0wSba_pJU_2coSdlDzJALINWgGj3xmU" target="_blank" rel="noopener">MEGA</a>
+      </div>
+      <p class="ed-filesize">Zbeura-SUPERLITE-1.0-i386.iso · 231 MB</p>
+    </article>
+
+    <!-- ============== 5. Zbeura Android 4.4.2 — MEGA LIVE ============== -->
+    <article class="edition" id="android">
+      <header class="ed-head">
+        <span class="ed-badge" data-ro="Disponibil" data-en="Available">Disponibil</span>
+        <h2>Zbeura Android 4.4.2 <span class="ed-sub">Android-x86 · KitKat</span></h2>
+        <p class="ed-tag"
+           data-ro="Android 4.4.2 KitKat portat pe PC. Interfață completă Android pe x86/x86_64."
+           data-en="Android 4.4.2 KitKat ported to PC. Full Android interface on x86/x86_64.">
+          Android 4.4.2 KitKat portat pe PC. Interfață completă Android pe x86/x86_64.
+        </p>
+      </header>
+      <div class="ed-specs">
+        <div class="spec">
+          <h3 data-ro="Minim" data-en="Minimum">Minim</h3>
+          <dl>
+            <dt>CPU</dt><dd data-ro="1 GHz, x86 cu SSE3" data-en="1 GHz, x86 with SSE3">1 GHz, x86 cu SSE3</dd>
+            <dt>RAM</dt><dd data-ro="384 MB (experimental)" data-en="384 MB (experimental)">384 MB (experimental)</dd>
+            <dt data-ro="Disc" data-en="Disk">Disc</dt><dd>4 GB</dd>
+            <dt data-ro="Stick USB" data-en="USB stick">Stick USB</dt><dd>1 GB</dd>
+          </dl>
+        </div>
+        <div class="spec">
+          <h3 data-ro="Recomandat" data-en="Recommended">Recomandat</h3>
+          <dl>
+            <dt>CPU</dt><dd data-ro="2 nuclee, 1,6 GHz" data-en="2 cores, 1.6 GHz">2 nuclee, 1,6 GHz</dd>
+            <dt>RAM</dt><dd>2 GB</dd>
+            <dt data-ro="Disc" data-en="Disk">Disc</dt><dd>16 GB</dd>
+          </dl>
+        </div>
+      </div>
+      <div class="ed-dl">
+        <a class="btn btn-primary" href="https://mega.nz/file/iKpXUTAZ#wuEHFGvqiTMqzZuEHT-d-QGwreqPQkXYCOqyYQCr2z0" target="_blank" rel="noopener">MEGA</a>
+      </div>
+      <p class="ed-filesize">Zbeura-Android-4.4.2.iso · 427 MB</p>
+    </article>
+
+    <!-- ============== 6. Zbeura Android 4.4.2 Lite — MEGA LIVE ============== -->
+    <article class="edition" id="android-lite">
+      <header class="ed-head">
+        <span class="ed-badge" data-ro="Disponibil" data-en="Available">Disponibil</span>
+        <h2>Zbeura Android 4.4.2 Lite <span class="ed-sub">Android-x86 Lite</span></h2>
+        <p class="ed-tag"
+           data-ro="Android 4.4.2 fără aplicații extra: doar launcher, browser și setări. Pentru tablete și netbook-uri."
+           data-en="Android 4.4.2 with no extra apps: just launcher, browser and settings. For tablets and netbooks.">
+          Android 4.4.2 fără aplicații extra: doar launcher, browser și setări. Pentru tablete și netbook-uri.
+        </p>
+      </header>
+      <div class="ed-specs">
+        <div class="spec">
+          <h3 data-ro="Minim" data-en="Minimum">Minim</h3>
+          <dl>
+            <dt>CPU</dt><dd data-ro="1 GHz, x86 cu SSE3" data-en="1 GHz, x86 with SSE3">1 GHz, x86 cu SSE3</dd>
+            <dt>RAM</dt><dd data-ro="256 MB (experimental)" data-en="256 MB (experimental)">256 MB (experimental)</dd>
+            <dt data-ro="Disc" data-en="Disk">Disc</dt><dd>4 GB</dd>
+            <dt data-ro="Stick USB" data-en="USB stick">Stick USB</dt><dd>512 MB</dd>
+          </dl>
+        </div>
+        <div class="spec">
+          <h3 data-ro="Recomandat" data-en="Recommended">Recomandat</h3>
+          <dl>
+            <dt>CPU</dt><dd data-ro="2 nuclee, 1,6 GHz" data-en="2 cores, 1.6 GHz">2 nuclee, 1,6 GHz</dd>
+            <dt>RAM</dt><dd>1 GB</dd>
+            <dt data-ro="Disc" data-en="Disk">Disc</dt><dd>8 GB</dd>
+          </dl>
+        </div>
+      </div>
+      <div class="ed-dl">
+        <a class="btn btn-primary" href="https://mega.nz/file/eHhHGCyZ#yTvTCLjX5Ap4aRsXDmeMQAP-hKupMsV17CS-V-5iXT0" target="_blank" rel="noopener">MEGA</a>
+      </div>
+      <p class="ed-filesize">Zbeura-Android-4.4.2-Lite.iso · 195 MB</p>
+    </article>
+
   </section>
 
   <section class="section mirror-note">
     <p class="dl-note"
-       data-ro="Toate ISO-urile sunt disponibile ca mirror și pe GitHub Releases la github.com/Zbeura/Zbeura/releases."
-       data-en="All ISOs are also mirrored on GitHub Releases at github.com/Zbeura/Zbeura/releases.">
-      Toate ISO-urile sunt disponibile ca mirror și pe GitHub Releases la github.com/Zbeura/Zbeura/releases.
+       data-ro="Edițiile 64-bit și 32-bit cu LXQt sunt în dezvoltare — se adaugă aici pe măsură ce sunt pregătite."
+       data-en="The 64-bit editions and the 32-bit LXQt edition are in development — they are added here as they are ready.">
+      Edițiile 64-bit și 32-bit cu LXQt sunt în dezvoltare — se adaugă aici pe măsură ce sunt pregătite.
     </p>
   </section>
 </main>
