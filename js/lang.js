@@ -24,6 +24,8 @@
       var val = nodes[i].getAttribute(attr);
       if (val !== null) nodes[i].textContent = val;
     }
+    var titleAttr = document.documentElement.getAttribute('data-title-' + lang);
+    if (titleAttr) document.title = titleAttr + ' · ZbeuraOS';
     var btns = document.querySelectorAll('.lang-toggle button[data-lang]');
     for (var j = 0; j < btns.length; j++) {
       btns[j].classList.toggle('active', btns[j].getAttribute('data-lang') === lang);

@@ -66,6 +66,10 @@ a { color: inherit; }
   transition: border-color .15s ease;
 }
 .nav-links a:hover { border-bottom-color: var(--fg); }
+.nav-links a.active {
+  border-bottom-color: var(--fg);
+  font-weight: 600;
+}
 
 .lang-toggle {
   display: flex;
@@ -316,43 +320,95 @@ a { color: inherit; }
   padding-bottom: 1px;
 }
 
-/* ===== Partnerships ===== */
-.partners {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 16px;
-  justify-content: center;
+/* ===== Page head (sub-pages) ===== */
+.page-head {
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 72px 32px 24px;
 }
-.partner {
+.page-head h1 {
+  font-size: clamp(32px, 4.5vw, 48px);
+  letter-spacing: -0.03em;
+  margin: 0 0 12px;
+  font-weight: 700;
+}
+.page-head p {
+  margin: 0;
+  font-size: 17px;
+  color: var(--muted);
+  max-width: 640px;
+}
+.page-head + .section { padding-top: 32px; }
+.page-head + .section-invert { padding-top: 64px; }
+
+/* ===== Partnerships — Main Partner ===== */
+.main-partner-label {
+  text-align: center;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--muted);
+  font-weight: 600;
+  margin: 0 auto 20px;
+}
+.main-partner {
   display: flex;
   align-items: center;
-  gap: 16px;
-  padding: 20px 28px;
-  border: 1px solid var(--border);
+  gap: 40px;
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 48px;
+  border: 1px solid var(--fg);
   text-decoration: none;
   color: var(--fg);
-  min-width: 320px;
-  transition: border-color .15s ease, transform .15s ease;
+  position: relative;
+  transition: background .18s ease;
 }
-.partner:hover {
-  border-color: var(--fg);
+.main-partner::before {
+  content: '';
+  position: absolute;
+  inset: -1px;
+  border: 1px solid transparent;
+  pointer-events: none;
+  transition: border-color .18s ease;
 }
-.partner img {
-  flex: 0 0 56px;
-  width: 56px;
-  height: 56px;
+.main-partner:hover {
+  background: #fafafa;
+}
+.main-partner:hover::before { border-color: #000; }
+.mp-logo {
+  flex: 0 0 128px;
+  width: 128px;
+  height: 128px;
   display: block;
 }
-.partner h3 {
-  margin: 0 0 2px;
-  font-size: 17px;
-  font-weight: 600;
-  letter-spacing: -0.01em;
+.mp-body { flex: 1; min-width: 0; }
+.mp-body h2 {
+  margin: 0 0 4px;
+  font-size: 32px;
+  letter-spacing: -0.02em;
+  font-weight: 700;
 }
-.partner p {
-  margin: 0;
-  font-size: 13px;
+.mp-role {
+  margin: 0 0 16px;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
   color: var(--muted);
+  font-weight: 600;
+}
+.mp-body > p {
+  margin: 0 0 20px;
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--fg);
+}
+.mp-visit {
+  display: inline-block;
+  font-size: 14px;
+  font-weight: 500;
+  border-bottom: 1px solid var(--fg);
+  padding-bottom: 1px;
 }
 
 /* ===== Footer ===== */
@@ -416,17 +472,46 @@ a { color: inherit; }
 }
 
 /* ===== Mobile ===== */
-@media (max-width: 760px) {
-  .nav { padding: 0 20px; gap: 12px; }
-  .nav-links { display: none; }
+@media (max-width: 860px) {
+  .nav { padding: 0 16px; gap: 10px; }
   .nav-brand span { display: none; }
-  .hero { padding: 64px 20px 48px; }
-  .section { padding: 64px 20px; }
+  .nav-links {
+    order: 3;
+    width: 100%;
+    gap: 14px;
+    justify-content: center;
+    margin: 0;
+    padding: 6px 0;
+    border-top: 1px solid var(--border);
+    font-size: 13px;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+  .nav {
+    height: auto;
+    flex-wrap: wrap;
+    padding-top: 10px;
+  }
+  .lang-toggle { margin-left: auto; }
+}
+@media (max-width: 760px) {
+  .hero { padding: 48px 20px 40px; }
+  .section { padding: 56px 20px; }
   .section-invert { padding-left: 20px; padding-right: 20px; }
+  .page-head { padding: 48px 20px 16px; }
   .person { flex-direction: column; align-items: center; text-align: center; padding: 24px; }
   .person-links { justify-content: center; }
   .footer { padding: 24px 20px; }
   .footer-links { margin-left: 0; width: 100%; }
+  .main-partner {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 24px;
+    padding: 32px 24px;
+  }
+  .mp-logo { flex: 0 0 96px; width: 96px; height: 96px; }
+  .mp-body h2 { font-size: 26px; }
 }
 
 /* ===== Font ===== */
